@@ -1,18 +1,13 @@
 import ErrorMessage from "./ErrorMessage.jsx";
 import Items from "./Items.jsx";
+import MapRendering from "./MapRendering.jsx";
 function Mapping({ itemsOfLetters }) {
   return (
     <>
-      <ul className="list-group">
+      <h1>List of fruits</h1>
+      <ul className="list-group ulContainer">
         <ErrorMessage ListOfItems={itemsOfLetters} />
-        {itemsOfLetters.map((AlphabeticalItems) => {
-          return (
-            <Items
-              key={AlphabeticalItems}
-              AlphabeticalItems={AlphabeticalItems}
-            ></Items>
-          );
-        })}
+        <MapRendering itemsOfFruits={itemsOfLetters}/>
       </ul>
     </>
   );
