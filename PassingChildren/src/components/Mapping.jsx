@@ -1,10 +1,11 @@
 import ErrorMessage from "./ErrorMessage.jsx";
-import Items from "./Items.jsx";
+
 import MapRendering from "./MapRendering.jsx";
+import styles from"./Mapping.module.css";
 function Mapping({ itemsOfLetters }) {
   return (
     <>
-      <h1>List of fruits</h1>
+      <h1 className={styles.headingOfFruits}>List of fruits</h1>
       <ul className="list-group ulContainer">
         <ErrorMessage ListOfItems={itemsOfLetters} />
         <MapRendering itemsOfFruits={itemsOfLetters}/>

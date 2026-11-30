@@ -1,3 +1,4 @@
+import Items from "./Items.jsx";
 function MapRendering({itemsOfFruits}) {
   return (
     <>
@@ -7,6 +8,7 @@ function MapRendering({itemsOfFruits}) {
             key={index}
             AlphabeticalItems={AlphabeticalItems}
           ></Items>
+          
         );
       })}
     </>
