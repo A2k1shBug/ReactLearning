@@ -1,14 +1,15 @@
 import styles from "./InputField.module.css";
 
-function InputField({ onHandleChange }) {
+function InputField({ onHandleKeyDown,valueUpdateText }) {
   return (
     <>
       <input
         className={styles.InputItem}
         type="text"
         placeholder="Enter the fruits items"
-        onChange={onHandleChange}
+        onKeyDown={onHandleKeyDown}
       ></input>
+      <p>{valueUpdateText}</p>
     </>
   );
 }
