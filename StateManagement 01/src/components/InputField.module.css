@@ -1,0 +1,9 @@
+.InputItem{
+    margin: 9px;
+    width: 95%;
+    border: 2px solid black;
+    border-radius: 3px;
+    padding: 2px;
+    text-align: center;
+
+}
