@@ -9,7 +9,7 @@ function App() {
   <>
       <TodoHeader />
       <TodoItem1 />
-      <div classNameName="Todo-item">
+      <div className="Todo-item">
       <TodoItem2 />
       <TodoItem3 />
       </div>

@@ -24,7 +24,7 @@ function App() {
       <TodoHeader />
       <TodoItem1 onNewItem={handleNewItem} />
       <WelcomeMessage itemsLists={todos}></WelcomeMessage>
-      <div classNameName="Todo-item">
+      <div className="Todo-item">
         <MappingListsOfItems
           itemsLists={todos}
           deleteButtonClick={handleDeleteItem}

@@ -22,9 +22,9 @@ function ButtonContainer() {
 
   return (
     <>
-      <div classNameName={styles.buttonContainer}>
+      <div className={styles.buttonContainer}>
         {buttonNames.map((buttonItems, index) => (
-          <button classNameName={styles.button} key= {index}>{buttonItems}</button>
+          <button className={styles.button} key= {index}>{buttonItems}</button>
         ))}
       </div>
     </>

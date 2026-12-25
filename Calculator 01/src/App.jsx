@@ -18,7 +18,7 @@ function App() {
     }
   };
   return (
-    <div classNameName="container">
+    <div className="container">
       <center>
         <Display initializerButton={displayValue} />
         <ButtonContainer onButtonClicked={onHandleClick} />

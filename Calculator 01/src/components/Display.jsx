@@ -3,7 +3,7 @@ function Display({initializerButton}) {
   return (
     <input type="text" 
     value={initializerButton}
-    classNameName={styles.displayHolder} readOnly/>
+    className={styles.displayHolder} readOnly/>
   );
 }
 export default Display;

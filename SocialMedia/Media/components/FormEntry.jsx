@@ -27,65 +27,65 @@ function FormEntry() {
   };
   return (
     <>
-      <form classNameName="form-entry" onSubmit={onHandleSubmit}>
-        <div classNameName="mb-3 ">
-          <label htmlFor="exampleFormControlInput1" classNameName="form-label">
+      <form className="form-entry" onSubmit={onHandleSubmit}>
+        <div className="mb-3 ">
+          <label htmlFor="exampleFormControlInput1" className="form-label">
             Enter your UserId here
           </label>
           <input
             type="text"
             ref={userIdElement}
-            classNameName="form-control"
+            className="form-control"
             id="exampleFormControlInput1"
           />
         </div>
-        <div classNameName="mb-3 ">
-          <label htmlFor="post-title" classNameName="form-label">
+        <div className="mb-3 ">
+          <label htmlFor="post-title" className="form-label">
             Post Title
           </label>
           <input
             type="text"
             ref={titleElement}
-            classNameName="form-control"
+            className="form-control"
             id="exampleFormControlInput1"
             placeholder="Enter the your title"
           />
         </div>
-        <div classNameName="mb-3">
-          <label htmlFor="post-content" classNameName="form-label">
+        <div className="mb-3">
+          <label htmlFor="post-content" className="form-label">
             Post Content
           </label>
           <input
-            classNameName="form-control"
+            className="form-control"
             ref={contentElement}
             id="post-content"
             rows="3"
           ></input>
         </div>
-        <div classNameName="mb-3 ">
-          <label htmlFor="reactions" classNameName="form-label">
+        <div className="mb-3 ">
+          <label htmlFor="reactions" className="form-label">
             Number of reactions
           </label>
           <input
             type="number"
             ref={reactionsElement}
-            classNameName="form-control"
+            className="form-control"
             id="reactions"
           />
         </div>
-        <div classNameName="mb-3 ">
-          <label htmlFor="tag" classNameName="form-label">
+        <div className="mb-3 ">
+          <label htmlFor="tag" className="form-label">
             Enter your hash tag
           </label>
           <input
             type="text"
             ref={hashTagElement}
-            classNameName="form-control"
+            className="form-control"
             id="tag"
             placeholder="Enter your hashtag here ....."
           />
         </div>
-        <button type="submit" classNameName="btn btn-primary">
+        <button type="submit" className="btn btn-primary">
           Post
         </button>
       </form>

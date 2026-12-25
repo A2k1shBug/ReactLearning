@@ -31,7 +31,7 @@ function App() {
       <TodoHeader />
       <TodoItem1 />
       <WelcomeMessage></WelcomeMessage>
-      <div classNameName="Todo-item">
+      <div className="Todo-item">
         <MappingListsOfItems></MappingListsOfItems>
       </div>
     </CreateTodoItemContext.Provider>

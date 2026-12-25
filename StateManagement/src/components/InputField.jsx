@@ -4,7 +4,7 @@ function InputField({ onHandleKeyDown,valueUpdateText }) {
   return (
     <>
       <input
-        classNameName={styles.InputItem}
+        className={styles.InputItem}
         type="text"
         placeholder="Enter the fruits items"
         onKeyDown={onHandleKeyDown}

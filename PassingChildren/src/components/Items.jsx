@@ -15,24 +15,24 @@ function Items(props) {
 
   return (
     <>
-      <li classNameName="list-group-item">
+      <li className="list-group-item">
         {props.AlphabeticalItems}
 
         {/* Normally onclick method in oneline */}
-        {/* <button classNameName={`btn btn-info ${styles.btnClick}`}
+        {/* <button className={`btn btn-info ${styles.btnClick}`}
         onClick={()=>
         console.log(`${props.AlphabeticalItems} 
         This item is buying`)}>Buy</button> */}
 
         {/* Normally passing the value in the reference variable */}
         {/* <button
-          classNameName={`btn btn-info ${styles.btnClick}`}
+          className={`btn btn-info ${styles.btnClick}`}
           onClick={() => onHandleClick(props.AlphabeticalItems)}
         >
           Buy
         </button> */}
          <button
-          classNameName={`btn btn-info ${styles.btnClick}`}
+          className={`btn btn-info ${styles.btnClick}`}
           onClick={onHandleClick}
         >
           Buy

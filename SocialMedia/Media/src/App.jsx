@@ -15,12 +15,12 @@ function App() {
   };
   return (
     <PostCardContextProvider>
-      <div classNameName="app-container">
+      <div className="app-container">
         <Sidebar
           sidebar={sidebar}
           onSideButtonClick={onHandleClickSidebar}
         ></Sidebar>
-        <div classNameName="search-bar">
+        <div className="search-bar">
           <Header></Header>
           {sidebar === "Home" ? (
             <FormEntry></FormEntry>

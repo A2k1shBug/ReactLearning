@@ -4,7 +4,7 @@ function InputField({ onHandleChange }) {
   return (
     <>
       <input
-        classNameName={styles.InputItem}
+        className={styles.InputItem}
         type="text"
         placeholder="Enter the fruits items"
         onChange={onHandleChange}

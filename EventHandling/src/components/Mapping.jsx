@@ -8,10 +8,10 @@ function Mapping({ itemsOfLetters }) {
   };
   return (
     <>
-      <h1 classNameName={styles.headingOfFruits}>List of fruits</h1>
+      <h1 className={styles.headingOfFruits}>List of fruits</h1>
 
       <InputField onHandleChange={onHandleChange}> </InputField>
-      <ul classNameName="list-group ulContainer">
+      <ul className="list-group ulContainer">
         <ErrorMessage ListOfItems={itemsOfLetters} />
         <MapRendering itemsOfFruits={itemsOfLetters} />
       </ul>

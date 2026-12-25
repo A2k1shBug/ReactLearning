@@ -2,7 +2,7 @@ import styles from "./TodoHeader.module.css";
 function TodoHeader() {
 
   return(
-  <center classNameName={styles["Heading-Container"]}> 
+  <center className={styles["Heading-Container"]}> 
   <h1>Todo App</h1>
   </center>
   );
