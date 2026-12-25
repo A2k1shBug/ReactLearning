@@ -1,15 +1,15 @@
 function TodoItem1() {
   return (
-    <div className="container ">
-      <div class="row">
-        <div class="col-4">
+    <div classNameName="container ">
+      <div className="row">
+        <div className="col-4">
           <input type="text" placeholder="Enter a todo..." />
         </div>
-        <div class="col-4">
+        <div className="col-4">
           <input type="date" />
         </div>
-        <div class="col-2">
-          <button type="button" class="btn btn-success todo-button ">
+        <div className="col-2">
+          <button type="button" className="btn btn-success todo-button ">
            Add
           </button>
         </div>

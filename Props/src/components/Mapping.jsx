@@ -3,7 +3,7 @@ import Items from "./Items.jsx";
 function Mapping({ itemsOfLetters }) {
   return (
     <>
-      <ul className="list-group">
+      <ul classNameName="list-group">
         <ErrorMessage ListOfItems={itemsOfLetters} />
         {itemsOfLetters.map((AlphabeticalItems) => {
           return (

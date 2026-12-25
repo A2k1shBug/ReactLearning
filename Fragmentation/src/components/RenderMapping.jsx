@@ -2,10 +2,10 @@ let RenderMapping = () => {
   let fruits = ["Apple", "Banana", "Mango", "Grapes", "Orange"];
   return (
     <>
-       <ul className="list-group list-group-flush">
+       <ul classNameName="list-group list-group-flush">
         {fruits.map((fruit) => {
           return (
-            <li className="list-group-item" key={fruit}>
+            <li classNameName="list-group-item" key={fruit}>
               {fruit}
             </li>
           );

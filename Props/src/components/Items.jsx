@@ -1,7 +1,7 @@
 function Items(props) {
   return (
     <>
-      <li className="list-group-item">{props.AlphabeticalItems}</li>
+      <li classNameName="list-group-item">{props.AlphabeticalItems}</li>
     </>
   );
 }

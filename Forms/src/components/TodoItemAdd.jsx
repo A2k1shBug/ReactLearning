@@ -16,9 +16,9 @@ function TodoItem1({ onAddItemButton }) {
     setTodoItem("");
   };
   return (
-    <div className="container ">
-      <form className="row" onSubmit={onHandleButtonClick}>
-        <div className="col-4 ">
+    <div classNameName="container ">
+      <form classNameName="row" onSubmit={onHandleButtonClick}>
+        <div classNameName="col-4 ">
           <input
             type="text"
             value={todoItem}
@@ -26,11 +26,11 @@ function TodoItem1({ onAddItemButton }) {
             onChange={handleTodoItemChange}
           />
         </div>
-        <div className="col-4">
+        <div classNameName="col-4">
           <input type="date" value={todoDate} onChange={handleTodoDateChange} />
         </div>
-        <div className="col-2">
-          <button type="submit" className="btn btn-success todo-button ">
+        <div classNameName="col-2">
+          <button type="submit" classNameName="btn btn-success todo-button ">
             Add
           </button>
         </div>

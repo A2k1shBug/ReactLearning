@@ -15,10 +15,10 @@ function Fragment() {
   //     <>
   //       <h1>Healthy Food</h1>
   //     {food.length === 0 && <h2>No Food Available</h2>}
-  //       <ul className="list-group list-group-flush">
+  //       <ul classNameName="list-group list-group-flush">
   //         {food.map((item) => {
   //           return (
-  //             <li className="list-group-item" key={item}>
+  //             <li classNameName="list-group-item" key={item}>
   //               {item}
   //             </li>
   //           );
@@ -41,9 +41,9 @@ function Fragment() {
       {food.length === 0 ? (
         <h2>No Food Available</h2>
       ) : (
-        <ul className="list-group list-group-flush">
+        <ul classNameName="list-group list-group-flush">
           {food.map((item) => (
-            <li className="list-group-item" key={item}>
+            <li classNameName="list-group-item" key={item}>
               {item}
             </li>
           ))}

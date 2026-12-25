@@ -12,20 +12,20 @@ function TodoItem1({onNewItem}) {
     onNewItem(todoName, dueDate);
   };
   return (
-    <div className="container ">
-      <form className="row" onSubmit={handleAddButtonClicked}>
-        <div className="col-4 ">
+    <div classNameName="container ">
+      <form classNameName="row" onSubmit={handleAddButtonClicked}>
+        <div classNameName="col-4 ">
           <input
             type="text"
             ref={todoNameElement}
             placeholder="Enter a todo..."
           />
         </div>
-        <div className="col-4">
+        <div classNameName="col-4">
           <input type="date" ref={dueDateElement} />
         </div>
-        <div className="col-2">
-          <button type="submit" className="btn btn-success todo-button ">
+        <div classNameName="col-2">
+          <button type="submit" classNameName="btn btn-success todo-button ">
             Add
           </button>
         </div>

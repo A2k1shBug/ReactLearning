@@ -14,7 +14,7 @@ function App() {
   <>
       <TodoHeader />
       <TodoItem1 />
-      <div className="Todo-item">
+      <div classNameName="Todo-item">
       <MappingListsOfItems itemsLists={ListOfTodosItem}/>
       </div>
     </>

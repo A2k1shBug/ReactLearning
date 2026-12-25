@@ -17,13 +17,13 @@ function Mapping({ itemsOfLetters }) {
   };
   return (
     <>
-      <h1 className={styles.headingOfFruits}>List of fruits</h1>
+      <h1 classNameName={styles.headingOfFruits}>List of fruits</h1>
 
       <InputField
         onHandleKeyDown={onHandleKeyDown}
         valueUpdateText={initailText}
       ></InputField>
-      <ul className="list-group ulContainer">
+      <ul classNameName="list-group ulContainer">
         <ErrorMessage ListOfItems={itemsOfLetters} />
         <MapRendering itemsOfFruits={itemsOfLetters} />
       </ul>

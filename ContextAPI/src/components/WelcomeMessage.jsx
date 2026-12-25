@@ -7,7 +7,7 @@ function WelcomeMessage() {
   return (
     <>
       {itemsLists.length === 0 && (
-        <h4 className={styes.welComeMessage}>
+        <h4 classNameName={styes.welComeMessage}>
           Have a Enjoying your day with Todo App.
         </h4>
       )}

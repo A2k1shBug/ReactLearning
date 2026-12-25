@@ -22,13 +22,13 @@ function ButtonContainer({onButtonClicked}) {
 
   return (
     <>
-      <div className={styles.buttonContainer}>
+      <div classNameName={styles.buttonContainer}>
         {buttonNames.map((buttonItems, index) => (
           <button
             onClick={()=>{
               onButtonClicked(buttonItems)
             }}
-            className={styles.button}
+            classNameName={styles.button}
             key={index}
           >
             {buttonItems}

@@ -4,7 +4,7 @@ import Display from "./components/Display";
 
 function App() {
   return (
-    <div className="container">
+    <div classNameName="container">
       <center>
         <Display />
         <ButtonContainer />

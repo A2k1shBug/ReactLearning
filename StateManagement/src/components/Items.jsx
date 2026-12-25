@@ -7,10 +7,10 @@ function Items({ AlphabeticalItems }) {
 
   return (
     <>
-      <li className="list-group-item">
+      <li classNameName="list-group-item">
         {AlphabeticalItems}
         <button
-          className={`btn btn-info ${styles.btnClick}`}
+          classNameName={`btn btn-info ${styles.btnClick}`}
           onClick={onHandleClick}
         >
           Buy

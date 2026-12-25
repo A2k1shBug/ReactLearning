@@ -13,7 +13,7 @@ function App() {
       <TodoHeader />
       <TodoItem1 />
       <WelcomeMessage></WelcomeMessage>
-      <div className="Todo-item">
+      <div classNameName="Todo-item">
         <MappingListsOfItems></MappingListsOfItems>
       </div>
     </TodoItemsContextProvider>
